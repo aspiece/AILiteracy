@@ -16,6 +16,12 @@ Then open `http://localhost:8000`.
 
 See [the student experience validation checklist](docs/pilot-validation-checklist.md). The revised published lesson HTML and worksheet text are the current source of truth. Test the deployed course on authorized student devices before closing pilot feedback items.
 
+## Certification assessment source (December 2026)
+
+The approved certification assessment is maintained in the access-controlled teacher question-bank workbook (Lesson 8, questions 8.6.1–8.6.20). The teacher-use export is generated from that workbook and distributed separately from this public course website. It contains 20 items worth 40 points and an intended mastery threshold of 32/40. Verify scoring and feedback settings in a test LMS course before release.
+
+The repository's historical `ASSESSMENT.md`, `assessment-questions.json` (26-item export), and Lesson 8 entry in `lesson-assessments.json` are legacy snapshots, not authoritative certification sources. Do not use them to create a new credential assessment or publish a revised answer key in this public repository. Existing public files/history contain older answers; retirement and access review are outstanding. Keep current LMS assessments and historical submissions intact.
+
 ## Rebuild from the source course archive
 
 **Important:** The original archive does not contain the November 2026 pilot revisions. The generator stops when it detects the revised lesson pages. Reconcile the archived source and question bank in a separate review branch before generating replacement pages. Do not overwrite the revised pages or assessment banks from the old archive.
