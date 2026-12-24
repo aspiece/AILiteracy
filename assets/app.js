@@ -277,8 +277,8 @@ if (stepper) {
     steps.forEach((step, stepIndex) => { step.hidden = stepIndex !== current; });
     const label = steps[current].dataset.stepLabel || String(current + 1);
     const percent = ((current + 1) / steps.length) * 100;
-    status.textContent = `Step ${label}`;
-    count.textContent = `${current + 1} of ${steps.length}`;
+    if (status) status.textContent = `Step ${label}`;
+    if (count) count.textContent = `${current + 1} of ${steps.length}`;
     progress.setAttribute('aria-valuenow', String(current + 1));
     progress.setAttribute('aria-valuetext', `Step ${current + 1} of ${steps.length}`);
     progressFill.style.width = `${percent}%`;
